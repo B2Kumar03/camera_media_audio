@@ -1,155 +1,155 @@
-import {
-  Button,
-  StyleSheet,
-  Text,
-  View,
-} from "react-native";
+// import {
+//   Button,
+//   StyleSheet,
+//   Text,
+//   View,
+// } from "react-native";
 
-import React, { useState } from "react";
+// import React, { useState } from "react";
 
-import {
-  useAudioPlayer,
-  useAudioPlayerStatus,
-} from "expo-audio";
+// import {
+//   useAudioPlayer,
+//   useAudioPlayerStatus,
+// } from "expo-audio";
 
 
-const Audio = () => {
+// const Audio = () => {
 
 
-  const player = useAudioPlayer(
-    require("../assets/audio.mp3")
-  );
+//   const player = useAudioPlayer(
+//     require("../assets/audio.mp3")
+//   );
 
 
-  const status = useAudioPlayerStatus(player);
+//   const status = useAudioPlayerStatus(player);
 
 
-  const [isPlaying, setIsPlaying] =
-    useState(false);
+//   const [isPlaying, setIsPlaying] =
+//     useState(false);
 
 
 
-  const playAudio = () => {
+//   const playAudio = () => {
 
-    player.play();
+//     player.play();
 
-    setIsPlaying(true);
+//     setIsPlaying(true);
 
-  };
+//   };
 
 
 
-  const pauseAudio = () => {
+//   const pauseAudio = () => {
 
-    player.pause();
+//     player.pause();
 
-    setIsPlaying(false);
+//     setIsPlaying(false);
 
-  };
+//   };
 
 
 
-  const stopAudio = () => {
+//   const stopAudio = () => {
 
-    player.pause();
+//     player.pause();
 
-    player.seekTo(0);
+//     player.seekTo(0);
 
-    setIsPlaying(false);
+//     setIsPlaying(false);
 
-  };
+//   };
 
 
 
 
-  return (
+//   return (
 
-    <View style={styles.container}>
+//     <View style={styles.container}>
 
 
-      <Text>
-        Audio Player
-      </Text>
+//       <Text>
+//         Audio Player
+//       </Text>
 
 
 
-      <Text>
+//       <Text>
 
-        {
-          (status.currentTime ?? 0).toFixed(1)
-        }
+//         {
+//           (status.currentTime ?? 0).toFixed(1)
+//         }
 
-        /
+//         /
 
-        {
-          (status.duration ?? 0).toFixed(1)
-        }
+//         {
+//           (status.duration ?? 0).toFixed(1)
+//         }
 
-        sec
+//         sec
 
-      </Text>
+//       </Text>
 
 
 
-      {
-        isPlaying ? (
+//       {
+//         isPlaying ? (
 
-          <Button
+//           <Button
 
-            title="Pause"
+//             title="Pause"
 
-            onPress={pauseAudio}
+//             onPress={pauseAudio}
 
-          />
+//           />
 
-        ) : (
+//         ) : (
 
-          <Button
+//           <Button
 
-            title="Play"
+//             title="Play"
 
-            onPress={playAudio}
+//             onPress={playAudio}
 
-          />
+//           />
 
-        )
-      }
+//         )
+//       }
 
 
 
 
-      <Button
+//       <Button
 
-        title="Stop"
+//         title="Stop"
 
-        onPress={stopAudio}
+//         onPress={stopAudio}
 
-      />
+//       />
 
 
-    </View>
+//     </View>
 
-  );
+//   );
 
-};
+// };
 
 
-export default Audio;
+// export default Audio;
 
 
 
-const styles = StyleSheet.create({
+// const styles = StyleSheet.create({
 
-  container: {
+//   container: {
 
-    flex: 1,
+//     flex: 1,
 
-    justifyContent: "center",
+//     justifyContent: "center",
 
-    alignItems: "center",
+//     alignItems: "center",
 
-    gap: 20,
+//     gap: 20,
 
-  },
+//   },
 
-});
+// });

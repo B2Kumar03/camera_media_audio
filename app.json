@@ -54,11 +54,18 @@
         "expo-audio",
         {
           "audioPermission": "Allow $(PRODUCT_NAME) to access your audio",
-           "recordAudioAndroid": true,
-           "enableBackgroundAudio": false,
-           "enableBackgroundPlayback": false
-
-
+          "recordAudioAndroid": true,
+          "enableBackgroundAudio": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      [
+        "expo-media-library",
+        {
+          "photosPermission": "Allow $(PRODUCT_NAME) to access your photos.",
+          "savePhotosPermission": "Allow $(PRODUCT_NAME) to save photos.",
+          "isAccessMediaLocationEnabled": true,
+          "granularPermissions": ["photo", "video", "audio"]
         }
       ]
     ],
